@@ -1,0 +1,5 @@
+# Copy this file to local.properties (Android Studio also adds sdk.dir there).
+# URL of YOUR deployed backend proxy (see backend/README) - NOT the Gemini key.
+BACKEND_URL=https://friend-ai-proxy.YOURNAME.workers.dev
+# Shared secret that the proxy checks (same value as the APP_TOKEN secret on the proxy).
+APP_TOKEN=change-me-to-a-long-random-string

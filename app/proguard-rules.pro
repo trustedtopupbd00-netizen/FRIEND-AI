@@ -1,0 +1,5 @@
+-keep class com.n4yemx.friendai.service.** { *; }
+-keep class com.n4yemx.friendai.data.** { *; }
+-dontwarn org.bouncycastle.**
+-dontwarn org.conscrypt.**
+-dontwarn org.openjsse.**
